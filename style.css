@@ -51,6 +51,29 @@ h1 {
   line-height: 1.25;
 }
 
+.title-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.app-icon {
+  width: 28px;
+  height: 28px;
+  border-radius: 8px;
+  background: var(--primary);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.app-icon svg {
+  width: 16px;
+  height: 16px;
+  fill: #ffffff;
+}
+
 .subtitle {
   margin: 0 0 20px;
   color: var(--muted);

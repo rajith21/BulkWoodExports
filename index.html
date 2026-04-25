@@ -4,13 +4,21 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>BulkWood CFT Calculator</title>
+  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
   <main class="app">
     <section class="card">
       <p class="greeting">Hello Rajith</p>
-      <h1>Cubic Feet (CFT) Calculator</h1>
+      <h1 class="title-row">
+        <span class="app-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" focusable="false">
+            <path d="M4 5h16v2H6v4h10v2H6v4h12v2H4z"></path>
+          </svg>
+        </span>
+        <span>Cubic Feet (CFT) Calculator</span>
+      </h1>
       <p class="subtitle">CFT = Length(ft) × Width(ft) × Height(ft)</p>
 
       <form id="cft-form" novalidate autocomplete="off">
@@ -65,6 +73,6 @@
   </main>
 
   <script src="https://cdn.jsdelivr.net/npm/jspdf@2.5.1/dist/jspdf.umd.min.js"></script>
-  <script src="script.js?v=20260425-6"></script>
+  <script src="script.js?v=20260425-7"></script>
 </body>
 </html>
