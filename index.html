@@ -1,0 +1,70 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BulkWood CFT Calculator</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="app">
+    <section class="card">
+      <p class="greeting">Hello Rajith</p>
+      <h1>Cubic Feet (CFT) Calculator</h1>
+      <p class="subtitle">CFT = Length(ft) × Width(ft) × Height(ft)</p>
+
+      <form id="cft-form" novalidate autocomplete="off">
+        <label for="heightFt">Height (feet)</label>
+        <input id="heightFt" name="heightFt" type="number" min="0" step="0.01" placeholder="e.g. 8" required />
+
+        <label for="widthIn">Width (inches)</label>
+        <input id="widthIn" name="widthIn" type="number" min="0" step="0.01" placeholder="e.g. 24" required />
+
+        <label for="depthIn">Depth (inches)</label>
+        <input id="depthIn" name="depthIn" type="number" min="0" step="0.01" placeholder="e.g. 12" required />
+
+        <label for="quantity">Quantity</label>
+        <input id="quantity" name="quantity" type="number" min="1" step="1" inputmode="numeric" pattern="[0-9]*" placeholder="e.g. 10" required />
+
+        <button type="submit">Add Entry</button>
+      </form>
+
+      <section id="result" class="result" aria-live="polite"></section>
+
+      <section class="entries-wrap">
+        <div class="entries-head">
+          <h2>Added Entries</h2>
+          <div class="actions-bar">
+            <button id="download-pdf" class="secondary-btn" type="button">Download PDF</button>
+            <button id="clear-all" class="secondary-btn" type="button">Clear All</button>
+          </div>
+        </div>
+        <div class="table-scroll">
+          <table>
+            <thead>
+              <tr>
+                <th>#</th>
+                <th>H (ft)</th>
+                <th>W (in)</th>
+                <th>D (in)</th>
+                <th>Qty</th>
+                <th>CFT</th>
+                <th>Actions</th>
+              </tr>
+            </thead>
+            <tbody id="entries-body">
+              <tr>
+                <td colspan="7" class="empty">No entries added yet.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p id="grand-total" class="grand-total">Grand Total: 0.000 ft³</p>
+      </section>
+    </section>
+  </main>
+
+  <script src="https://cdn.jsdelivr.net/npm/jspdf@2.5.1/dist/jspdf.umd.min.js"></script>
+  <script src="script.js?v=20260425-5"></script>
+</body>
+</html>
