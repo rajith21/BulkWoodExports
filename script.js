@@ -205,13 +205,13 @@ function renderEntries() {
     if (editingIndex === index) {
       return `
         <tr data-index="${index}">
-          <td>${index + 1}</td>
-          <td><input class="row-edit-input" data-field="heightFt" type="number" min="0" step="0.01" value="${entry.heightFt}"></td>
-          <td><input class="row-edit-input" data-field="widthIn" type="number" min="0" step="0.01" value="${entry.widthIn}"></td>
-          <td><input class="row-edit-input" data-field="depthIn" type="number" min="0" step="0.01" value="${entry.depthIn}"></td>
-          <td><input class="row-edit-input" data-field="quantity" type="number" min="1" step="1" value="${entry.quantity}"></td>
-          <td>${entry.totalCft.toFixed(3)}</td>
-          <td>
+          <td data-label="#">${index + 1}</td>
+          <td data-label="H (ft)"><input class="row-edit-input" data-field="heightFt" type="number" min="0" step="0.01" value="${entry.heightFt}"></td>
+          <td data-label="W (in)"><input class="row-edit-input" data-field="widthIn" type="number" min="0" step="0.01" value="${entry.widthIn}"></td>
+          <td data-label="D (in)"><input class="row-edit-input" data-field="depthIn" type="number" min="0" step="0.01" value="${entry.depthIn}"></td>
+          <td data-label="Qty"><input class="row-edit-input" data-field="quantity" type="number" min="1" step="1" value="${entry.quantity}"></td>
+          <td data-label="CFT">${entry.totalCft.toFixed(3)}</td>
+          <td data-label="Actions">
             <div class="row-actions">
               <button class="row-action-text save-btn" type="button" data-action="save-edit" data-index="${index}">Save</button>
               <button class="row-action-text cancel-btn" type="button" data-action="cancel-edit" data-index="${index}">Cancel</button>
@@ -223,13 +223,13 @@ function renderEntries() {
 
     return `
       <tr data-index="${index}">
-        <td>${index + 1}</td>
-        <td>${entry.heightFt.toFixed(2)}</td>
-        <td>${entry.widthIn.toFixed(2)}</td>
-        <td>${entry.depthIn.toFixed(2)}</td>
-        <td>${entry.quantity}</td>
-        <td>${entry.totalCft.toFixed(3)}</td>
-        <td>
+        <td data-label="#">${index + 1}</td>
+        <td data-label="H (ft)">${entry.heightFt.toFixed(2)}</td>
+        <td data-label="W (in)">${entry.widthIn.toFixed(2)}</td>
+        <td data-label="D (in)">${entry.depthIn.toFixed(2)}</td>
+        <td data-label="Qty">${entry.quantity}</td>
+        <td data-label="CFT">${entry.totalCft.toFixed(3)}</td>
+        <td data-label="Actions">
           <div class="row-actions">
             <button class="icon-btn edit-icon-btn" type="button" data-action="start-edit" data-index="${index}" title="Edit entry" aria-label="Edit entry">
               <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
